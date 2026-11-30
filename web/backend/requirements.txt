@@ -4,7 +4,7 @@ uvicorn==0.54.0
 pydantic==2.14.1
 pydantic-core==2.50.1
 starlette==1.7.0
-annotated-doc==0.0.5
+annotated-doc==0.0.7
 annotated-types==0.8.0
 anyio==4.15.1
 click==8.5.0
